@@ -200,7 +200,7 @@ flowchart LR
 <a href="https://www.linkedin.com/in/sharon-varghese-38ba58325/"><img src="https://img.shields.io/badge/LINKEDIN-sharon--varghese-F5F5F5?style=for-the-badge&labelColor=161616" alt="LINKEDIN sharon-varghese" /></a>
 <a href="https://www.instagram.com/sh.46.on/"><img src="https://img.shields.io/badge/INSTAGRAM-sh.46.on-F5F5F5?style=for-the-badge&labelColor=161616" alt="INSTAGRAM sh.46.on" /></a>
 <a href="https://www.facebook.com/sh.46.on"><img src="https://img.shields.io/badge/FACEBOOK-sh.46.on-F5F5F5?style=for-the-badge&labelColor=161616" alt="FACEBOOK sh.46.on" /></a>
-<a href="https://sh46on.netlify.app"><img src="https://img.shields.io/badge/PORTFOLIO-sh46on.netlify.app-F5F5F5?style=for-the-badge&labelColor=161616" alt="PORTFOLIO sh46on.netlify.app" /></a>
+<a href="https://sh46on.github.io"><img src="https://img.shields.io/badge/PORTFOLIO-sh46on.github.io-F5F5F5?style=for-the-badge&labelColor=161616" alt="PORTFOLIO sh46on.netlify.app" /></a>
 <a href="mailto:sharonvarghese935@gmail.com"><img src="https://img.shields.io/badge/EMAIL-sharonvarghese935%40gmail.com-F5F5F5?style=for-the-badge&labelColor=161616" alt="EMAIL sharonvarghese935@gmail.com" /></a>
 </p>
 
