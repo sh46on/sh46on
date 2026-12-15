@@ -1,14 +1,26 @@
 <!--
-  OPTIONAL ANIMATION (off on purpose: a README cannot animate without a hosted image).
-  To switch on a typing animation, paste this line anywhere below the nav bar:
-  <p align="center"><img src="https://readme-typing-svg.demolab.com?font=Inter&size=20&color=F5F5F5&center=true&vCenter=true&width=700&lines=Web+products+that+feel+quick+and+considered;React+and+Angular+up+front%2C+Python+and+Django+underneath" alt="" /></p>
+  README for the GitHub profile repo: create a PUBLIC repo named exactly "sh46on" (same as the username)
+  and save this file as README.md in it.
+
+  Everything is code. Nothing is uploaded. Animated pieces come from URL-rendered SVGs:
+  capsule-render (wave header/footer), readme-typing-svg (typing lines), github-readme-stats,
+  streak-stats and activity-graph (live stats), shields.io (badges). Mermaid renders natively on GitHub.
+
+  OPTIONAL contribution snake (needs a GitHub Action that writes an "output" branch; see Platane/snk):
+  <p align="center"><img src="https://raw.githubusercontent.com/sh46on/sh46on/output/github-contribution-grid-snake-dark.svg" alt="snake" /></p>
 -->
+
+<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=060606&height=230&section=header&text=Sharon%20K%20Varghese&fontSize=54&fontColor=F5F5F5&animation=fadeIn&fontAlignY=36&desc=Software%20Developer%20%2F%2F%20Kochi%2C%20Kerala&descSize=18&descAlignY=58&descColor=BDBDBD" width="100%" alt="Sharon K Varghese, Software Developer" />
+</div>
+
+<p align="center"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=2800&pause=900&color=F5F5F5&background=060606&center=true&vCenter=true&width=780&height=64&lines=Software+Developer+%40+Quest+Innovative+Solutions;React+and+Angular+up+front;Python+and+Django+underneath;Web+products+that+feel+quick+and+considered;Secure+backends+%7C+responsive+UIs+%7C+tuned+databases" alt="Software Developer at Quest Innovative Solutions. React and Angular up front, Python and Django underneath." /></p>
 
 <div align="center">
 <table align="center"><tr><td>
 <pre>
 ┌──────────────────────────────────────────────────────────────┐
-│ ● ● ●                              sh46on@kochi: ~/portfolio │
+│ o o o                              sh46on@kochi: ~/portfolio │
 ├──────────────────────────────────────────────────────────────┤
 │                                                              │
 │                   ╔═╗╦ ╦╔═╗╦═╗╔═╗╔╗╔  ╦╔═                    │
@@ -20,18 +32,18 @@
 │                   ╚╝ ╩ ╩╩╚═╚═╝╩ ╩╚═╝╚═╝╚═╝                   │
 │                                                              │
 │                      <b>SOFTWARE DEVELOPER</b>                      │
-│          Quest Innovative Solutions · Kochi, Kerala          │
+│          Quest Innovative Solutions | Kochi, Kerala          │
 │                                                              │
 ├──────────────────────────────────────────────────────────────┤
 │  $ whoami                                                    │
-│  ► <b>sh46on · sh.46.on · SV</b>                                    │
+│  &gt; <b>Sharon K Varghese | sh46on | sh.46.on | SV</b>                │
 │  $ cat about.txt                                             │
-│  ► <b>web products that feel quick and considered</b>               │
+│  &gt; <b>web products that feel quick and considered</b>               │
 │  $ stack --list                                              │
-│  ► <b>React · Angular  ──►  Python · Django</b>                     │
-│  $ █                                                         │
+│  &gt; <b>React | Angular  --&gt;  Python | Django</b>                     │
+│  $ _                                                         │
 ├──────────────────────────────────────────────────────────────┤
-│ ● ONLINE │ KOCHI, IN │ SINCE 2024 │ IST UTC+5:30             │
+│  [ ONLINE ]  KOCHI, IN  |  SINCE 2024  |  IST UTC+5:30       │
 └──────────────────────────────────────────────────────────────┘
 </pre>
 </td></tr></table>
@@ -41,6 +53,7 @@
   <kbd><a href="#about">&nbsp;ABOUT&nbsp;</a></kbd>
   <kbd><a href="#selected-work">&nbsp;WORK&nbsp;</a></kbd>
   <kbd><a href="#skills">&nbsp;SKILLS&nbsp;</a></kbd>
+  <kbd><a href="#telemetry">&nbsp;STATS&nbsp;</a></kbd>
   <kbd><a href="#experience">&nbsp;EXPERIENCE&nbsp;</a></kbd>
   <kbd><a href="#certifications">&nbsp;CERTS&nbsp;</a></kbd>
   <kbd><a href="#connect">&nbsp;CONNECT&nbsp;</a></kbd>
@@ -56,6 +69,17 @@
 
 I'm a **Software Developer at Quest Innovative Solutions** in Kochi, Kerala, since August 10, 2026, after a year and a half there as a Software Engineer Trainee. I build with **React and Angular** up front and **Python and Django** underneath: secure backends, responsive interfaces and databases tuned for performance, written as clean, maintainable code.
 
+```text
+$ cat profile.txt
+name      : Sharon K Varghese
+aliases   : sh46on, sh.46.on, SV
+role      : Software Developer @ Quest Innovative Solutions
+location  : Kochi, Kerala, India (IST, UTC+5:30)
+up front  : React, Angular
+underneath: Python, Django, Django REST Framework
+mantra    : web products that feel quick and considered
+```
+
 <table width="100%">
 <tr>
 <td align="center" width="20%"><h3>2024</h3><sub><code>BUILDING SINCE</code></sub></td>
@@ -65,6 +89,8 @@ I'm a **Software Developer at Quest Innovative Solutions** in Kochi, Kerala, sin
 <td align="center" width="20%"><h3>3+</h3><sub><code>INTERNS MENTORED</code></sub></td>
 </tr>
 </table>
+
+<p align="center"><code>░▒▓█▓▒░  ◊  ░▒▓█▓▒░</code></p>
 
 ## SELECTED WORK
 
@@ -92,9 +118,9 @@ Travel website for Kerala and South India tour packages, with WhatsApp enquiries
 </td>
 </tr>
 <tr>
-<td align="center"><b><a href="https://dealsbykeqa.com">VISIT dealsbykeqa.com &rarr;</a></b></td>
-<td align="center"><b><a href="https://dqdgaming.com">VISIT dqdgaming.com &rarr;</a></b></td>
-<td align="center"><b><a href="https://lovelandholidays.com">VISIT lovelandholidays.com &rarr;</a></b></td>
+<td align="center"><a href="https://dealsbykeqa.com"><img src="https://img.shields.io/badge/VISIT-dealsbykeqa.com-F5F5F5?style=for-the-badge&labelColor=060606" alt="VISIT dealsbykeqa.com" /></a></td>
+<td align="center"><a href="https://dqdgaming.com"><img src="https://img.shields.io/badge/VISIT-dqdgaming.com-F5F5F5?style=for-the-badge&labelColor=060606" alt="VISIT dqdgaming.com" /></a></td>
+<td align="center"><a href="https://lovelandholidays.com"><img src="https://img.shields.io/badge/VISIT-lovelandholidays.com-F5F5F5?style=for-the-badge&labelColor=060606" alt="VISIT lovelandholidays.com" /></a></td>
 </tr>
 </table>
 
@@ -112,17 +138,19 @@ Travel website for Kerala and South India tour packages, with WhatsApp enquiries
 
 </details>
 
+<p align="center"><code>░▒▓█▓▒░  ◊  ░▒▓█▓▒░</code></p>
+
 ## SKILLS
 
 <sub><code>// toolchain</code></sub>
 
 <table width="100%">
-<tr><td width="170" valign="top"><code>LANGUAGES</code></td><td><kbd>Python</kbd> <kbd>JavaScript</kbd> <kbd>TypeScript</kbd></td></tr>
-<tr><td valign="top"><code>FRONTEND</code></td><td><kbd>React.js</kbd> <kbd>Angular</kbd> <kbd>HTML5</kbd> <kbd>CSS3</kbd> <kbd>Bootstrap</kbd> <kbd>jQuery</kbd> <kbd>Vite</kbd> <kbd>Framer Motion</kbd></td></tr>
-<tr><td valign="top"><code>BACKEND</code></td><td><kbd>Django</kbd> <kbd>Django REST Framework</kbd> <kbd>Flask</kbd> <kbd>Celery</kbd></td></tr>
-<tr><td valign="top"><code>DATABASES</code></td><td><kbd>MySQL</kbd> <kbd>MongoDB</kbd> <kbd>SQLite</kbd> <kbd>Redis</kbd></td></tr>
-<tr><td valign="top"><code>TOOLS &amp; CLOUD</code></td><td><kbd>Git</kbd> <kbd>Docker</kbd> <kbd>Firebase</kbd> <kbd>AWS S3</kbd> <kbd>Postman</kbd> <kbd>VS Code</kbd></td></tr>
-<tr><td valign="top"><code>AI</code></td><td><kbd>GenAI</kbd> <kbd>GenKit</kbd></td></tr>
+<tr><td width="170" valign="top"><code>LANGUAGES</code></td><td><img src="https://img.shields.io/badge/Python-161616?style=flat-square&labelColor=161616&logo=python&logoColor=F5F5F5" alt="Python" /> <img src="https://img.shields.io/badge/JavaScript-161616?style=flat-square&labelColor=161616&logo=javascript&logoColor=F5F5F5" alt="JavaScript" /> <img src="https://img.shields.io/badge/TypeScript-161616?style=flat-square&labelColor=161616&logo=typescript&logoColor=F5F5F5" alt="TypeScript" /></td></tr>
+<tr><td width="170" valign="top"><code>FRONTEND</code></td><td><img src="https://img.shields.io/badge/React.js-161616?style=flat-square&labelColor=161616&logo=react&logoColor=F5F5F5" alt="React.js" /> <img src="https://img.shields.io/badge/Angular-161616?style=flat-square&labelColor=161616&logo=angular&logoColor=F5F5F5" alt="Angular" /> <img src="https://img.shields.io/badge/HTML5-161616?style=flat-square&labelColor=161616&logo=html5&logoColor=F5F5F5" alt="HTML5" /> <img src="https://img.shields.io/badge/CSS3-161616?style=flat-square&labelColor=161616&logo=css3&logoColor=F5F5F5" alt="CSS3" /> <img src="https://img.shields.io/badge/Bootstrap-161616?style=flat-square&labelColor=161616&logo=bootstrap&logoColor=F5F5F5" alt="Bootstrap" /> <img src="https://img.shields.io/badge/jQuery-161616?style=flat-square&labelColor=161616&logo=jquery&logoColor=F5F5F5" alt="jQuery" /> <img src="https://img.shields.io/badge/Vite-161616?style=flat-square&labelColor=161616&logo=vite&logoColor=F5F5F5" alt="Vite" /> <img src="https://img.shields.io/badge/Framer_Motion-161616?style=flat-square&labelColor=161616&logo=framer&logoColor=F5F5F5" alt="Framer Motion" /></td></tr>
+<tr><td width="170" valign="top"><code>BACKEND</code></td><td><img src="https://img.shields.io/badge/Django-161616?style=flat-square&labelColor=161616&logo=django&logoColor=F5F5F5" alt="Django" /> <img src="https://img.shields.io/badge/Django_REST_Framework-161616?style=flat-square&labelColor=161616&logo=django&logoColor=F5F5F5" alt="Django REST Framework" /> <img src="https://img.shields.io/badge/Flask-161616?style=flat-square&labelColor=161616&logo=flask&logoColor=F5F5F5" alt="Flask" /> <img src="https://img.shields.io/badge/Celery-161616?style=flat-square&labelColor=161616&logo=celery&logoColor=F5F5F5" alt="Celery" /></td></tr>
+<tr><td width="170" valign="top"><code>DATABASES</code></td><td><img src="https://img.shields.io/badge/MySQL-161616?style=flat-square&labelColor=161616&logo=mysql&logoColor=F5F5F5" alt="MySQL" /> <img src="https://img.shields.io/badge/MongoDB-161616?style=flat-square&labelColor=161616&logo=mongodb&logoColor=F5F5F5" alt="MongoDB" /> <img src="https://img.shields.io/badge/SQLite-161616?style=flat-square&labelColor=161616&logo=sqlite&logoColor=F5F5F5" alt="SQLite" /> <img src="https://img.shields.io/badge/Redis-161616?style=flat-square&labelColor=161616&logo=redis&logoColor=F5F5F5" alt="Redis" /></td></tr>
+<tr><td width="170" valign="top"><code>TOOLS &amp; CLOUD</code></td><td><img src="https://img.shields.io/badge/Git-161616?style=flat-square&labelColor=161616&logo=git&logoColor=F5F5F5" alt="Git" /> <img src="https://img.shields.io/badge/Docker-161616?style=flat-square&labelColor=161616&logo=docker&logoColor=F5F5F5" alt="Docker" /> <img src="https://img.shields.io/badge/Firebase-161616?style=flat-square&labelColor=161616&logo=firebase&logoColor=F5F5F5" alt="Firebase" /> <img src="https://img.shields.io/badge/AWS_S3-161616?style=flat-square&labelColor=161616&logo=amazons3&logoColor=F5F5F5" alt="AWS S3" /> <img src="https://img.shields.io/badge/Postman-161616?style=flat-square&labelColor=161616" alt="Postman" /> <img src="https://img.shields.io/badge/VS_Code-161616?style=flat-square&labelColor=161616" alt="VS Code" /></td></tr>
+<tr><td width="170" valign="top"><code>AI</code></td><td><img src="https://img.shields.io/badge/GenAI-161616?style=flat-square&labelColor=161616" alt="GenAI" /> <img src="https://img.shields.io/badge/GenKit-161616?style=flat-square&labelColor=161616" alt="GenKit" /></td></tr>
 <tr><td valign="top"><code>CONCEPTS</code></td><td><kbd>MVC</kbd> <kbd>Auth &amp; AuthZ</kbd> <kbd>REST APIs</kbd> <kbd>CRUD</kbd> <kbd>DB Optimization</kbd> <kbd>Agile</kbd> <kbd>OOP</kbd></td></tr>
 </table>
 
@@ -144,6 +172,27 @@ flowchart LR
     linkStyle default stroke:#8a8a8a,stroke-width:2px
 ```
 
+<p align="center"><code>░▒▓█▓▒░  ◊  ░▒▓█▓▒░</code></p>
+
+## TELEMETRY
+
+<sub><code>// live from GitHub</code></sub>
+
+<table width="100%">
+<tr>
+<td width="50%" align="center"><img src="https://github-readme-stats.vercel.app/api?username=sh46on&show_icons=true&include_all_commits=true&hide_title=false&bg_color=060606&title_color=F5F5F5&text_color=BDBDBD&icon_color=F5F5F5&border_color=2A2A2A&border_radius=8" width="100%" alt="GitHub stats for sh46on" /></td>
+<td width="50%" align="center"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sh46on&layout=compact&langs_count=8&bg_color=060606&title_color=F5F5F5&text_color=BDBDBD&icon_color=F5F5F5&border_color=2A2A2A&border_radius=8" width="100%" alt="Most used languages" /></td>
+</tr>
+<tr>
+<td colspan="2" align="center"><img src="https://streak-stats.demolab.com?user=sh46on&background=060606&border=2A2A2A&stroke=2A2A2A&ring=F5F5F5&fire=F5F5F5&currStreakNum=F5F5F5&sideNums=F5F5F5&currStreakLabel=F5F5F5&sideLabels=BDBDBD&dates=8A8A8A&border_radius=8" width="100%" alt="GitHub streak" /></td>
+</tr>
+<tr>
+<td colspan="2" align="center"><img src="https://github-readme-activity-graph.vercel.app/graph?username=sh46on&bg_color=060606&color=F5F5F5&line=F5F5F5&point=FFFFFF&area=true&area_color=F5F5F5&hide_border=true&custom_title=Contribution%20Graph" width="100%" alt="Contribution graph" /></td>
+</tr>
+</table>
+
+<p align="center"><code>░▒▓█▓▒░  ◊  ░▒▓█▓▒░</code></p>
+
 ## EXPERIENCE
 
 <sub><code>// commit history</code></sub>
@@ -153,13 +202,13 @@ flowchart LR
 <pre>
 ┌─ career.log ─────────────────────────────────────────────────┐
 │                                                              │
-│  AUG 2026 ► NOW        ●  <b>Software Developer</b>                 │
-│                        │  Quest Innovative Solutions, Kochi  │
-│                        │                                     │
-│  JUN 2024 ► DEC 2025   ●  <b>Software Engineer Trainee</b>          │
-│                        │  Quest Innovative Solutions, Kochi  │
-│                        │                                     │
-│  MAR 2024 ► JUN 2024   ●  <b>Python Full-Stack Developer Intern</b> │
+│  AUG 2026 -&gt; NOW       o  <b>Software Developer</b>                 │
+│                        |  Quest Innovative Solutions, Kochi  │
+│                        |                                     │
+│  JUN 2024 -&gt; DEC 2025  o  <b>Software Engineer Trainee</b>          │
+│                        |  Quest Innovative Solutions, Kochi  │
+│                        |                                     │
+│  MAR 2024 -&gt; JUN 2024  o  <b>Python Full-Stack Developer Intern</b> │
 │                           Quest Innovative Solutions         │
 │                                                              │
 └──────────────────────────────────────────────────────────────┘
@@ -204,22 +253,28 @@ flowchart LR
 
 </details>
 
+<p align="center"><code>░▒▓█▓▒░  ◊  ░▒▓█▓▒░</code></p>
+
 ## CERTIFICATIONS
 
 <sub><code>// verified learning</code></sub>
 
-| Certification | Issuer |
-|:--|:--|
-| **Python Full-Stack Developer** | Quest Innovative Solutions |
-| **Agile Project Management** | HP LIFE |
-| **SQL and Relational Databases 101** | United Latino Students Association |
-| **AI-Powered Software and System Design** | DeepLearning.AI |
-| **Team Software Engineering with AI** | DeepLearning.AI |
-| **AWS S3 Basics** | United Latino Students Association |
+| # | Certification | Issuer |
+|:-:|:--|:--|
+| `01` | **Python Full-Stack Developer** | Quest Innovative Solutions |
+| `02` | **Agile Project Management** | HP LIFE |
+| `03` | **SQL and Relational Databases 101** | United Latino Students Association |
+| `04` | **AI-Powered Software and System Design** | DeepLearning.AI |
+| `05` | **Team Software Engineering with AI** | DeepLearning.AI |
+| `06` | **AWS S3 Basics** | United Latino Students Association |
+
+<p align="center"><code>░▒▓█▓▒░  ◊  ░▒▓█▓▒░</code></p>
 
 ## CONNECT
 
 <sub><code>// open channel</code></sub>
+
+<p align="center"><a href="https://github.com/sh46on"><img src="https://img.shields.io/badge/GITHUB-sh46on-F5F5F5?style=for-the-badge&labelColor=060606" alt="GITHUB sh46on" /></a> <a href="https://www.linkedin.com/in/sharon-varghese-38ba58325/"><img src="https://img.shields.io/badge/LINKEDIN-sharon--varghese-F5F5F5?style=for-the-badge&labelColor=060606" alt="LINKEDIN sharon-varghese" /></a> <a href="https://www.instagram.com/sh.46.on/"><img src="https://img.shields.io/badge/INSTAGRAM-sh.46.on-F5F5F5?style=for-the-badge&labelColor=060606" alt="INSTAGRAM sh.46.on" /></a> <a href="https://sh46on.netlify.app"><img src="https://img.shields.io/badge/PORTFOLIO-sh46on.netlify.app-F5F5F5?style=for-the-badge&labelColor=060606" alt="PORTFOLIO sh46on.netlify.app" /></a></p>
 
 <table width="100%">
 <tr><td width="170"><code>GITHUB</code></td><td><a href="https://github.com/sh46on">github.com/sh46on</a></td></tr>
@@ -232,17 +287,25 @@ flowchart LR
 
 <p align="center"><code>░▒▓█▓▒░  ◊  ░▒▓█▓▒░</code></p>
 
+<p align="center"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=2600&pause=1200&color=F5F5F5&background=060606&center=true&vCenter=true&width=620&height=54&lines=Thanks+for+stopping+by.;Got+something+to+build%3F+Say+hello." alt="Thanks for stopping by. Got something to build? Say hello." /></p>
+
 <div align="center">
 <table align="center"><tr><td>
 <pre>
 ┌─ exit 0 ───────────────────────────────────────────┐
 │                                                    │
-│  ► thanks for stopping by.                         │
-│  ► got something to build? say hello.              │
+│  &gt; thanks for stopping by.                         │
+│  &gt; got something to build? say hello.              │
 │                                                    │
-│  [ session closed · sh46on · Kochi, Kerala ]       │
+│    [ session closed | sh46on | Kochi, Kerala ]     │
 │                                                    │
 └────────────────────────────────────────────────────┘
 </pre>
 </td></tr></table>
+</div>
+
+<p align="center"><img src="https://komarev.com/ghpvc/?username=sh46on&label=PROFILE+VIEWS&color=161616&style=for-the-badge" alt="Profile views" /></p>
+
+<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=060606&height=120&section=footer" width="100%" alt="" />
 </div>
